@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CRM - Solar Prisma (demonstração)</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="pg-crm">
+  <header class="topo">
+    <a class="marca" href="/">
+      <span class="marca-icone" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </span>
+      <span><strong>Solar Prisma</strong><small>energia solar para empresas</small></span>
+    </a>
+    <nav class="menu">
+      <a href="/">Atendimento</a>
+      <a href="/crm" class="ativo">CRM</a>
+      <span class="selo">Demonstração</span>
+    </nav>
+  </header>
+
+  <main class="pagina">
+    <div class="pagina-cab">
+      <div>
+        <h1>Leads</h1>
+        <p id="resumo" class="resumo"></p>
+      </div>
+      <div class="baixar">
+        <a id="baixar-xlsx" class="btn" href="/api/crm/exportar?formato=xlsx">Baixar Excel</a>
+        <a id="baixar-csv" class="btn sec" href="/api/crm/exportar?formato=csv">Baixar CSV</a>
+      </div>
+    </div>
+    <div id="funil" class="funil funil-h" aria-label="Funil de vendas"></div>
+    <form class="filtros" id="filtros" autocomplete="off">
+      <label>Busca<input id="f-busca" type="search" placeholder="Nome, empresa, cidade ou segmento"></label>
+      <label>Faixa
+        <select id="f-faixa"><option value="">Todas</option><option value="quente">Quente</option><option value="morno">Morno</option><option value="frio">Frio</option></select>
+      </label>
+      <label>Etapa
+        <select id="f-status"><option value="">Todas</option><option value="novo">Novo (dados incompletos)</option><option value="qualificado">Qualificado</option><option value="agendado">Contato agendado</option></select>
+      </label>
+    </form>
+    <div class="tabela-wrap">
+      <table class="tabela">
+        <thead><tr><th>Nota</th><th>Faixa</th><th>Lead</th><th>Segmento</th><th>Cidade</th><th class="num">Conta de luz</th><th>Prazo</th><th>Decisão</th><th>Contato</th><th>Etapa</th><th>Atualizado</th></tr></thead>
+        <tbody id="corpo"></tbody>
+      </table>
+      <p id="vazio" class="vazio" hidden>Nenhum lead encontrado com esses filtros.</p>
+    </div>
+    <p class="nota-rodape">Clique em uma linha para ver, ponto a ponto, por que o lead recebeu aquela nota. Contatos aparecem mascarados no demonstrativo público.</p>
+  </main>
+
+  <footer class="rodape">
+    Empresa fictícia, dados inventados.
+    <br><a id="cta-contato" class="cta-rodape" href="https://wa.me/5527999941688" target="_blank" rel="noopener">Quer um assim? Fale com Gabriel</a>
+  </footer>
+  <script src="/static/comum.js"></script>
+  <script src="/static/crm.js"></script>
+</body>
+</html>
