@@ -4,7 +4,7 @@ Um assistente de conversa para o site e o WhatsApp da sua empresa que atende tod
 
 > Demonstração com uma empresa **fictícia** (Solar Prisma, energia solar para empresas). Todos os dados são inventados. Ainda não está publicado: para ver, rode localmente (veja "Como rodar").
 
-![Demonstração](docs/preview.png)
+![Demonstração](docs/demo.gif)
 
 ## A dor
 
