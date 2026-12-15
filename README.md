@@ -2,7 +2,7 @@
 
 Um assistente de conversa para o site e o WhatsApp da sua empresa que atende todo contato na hora, descobre se ele tem perfil de compra e entrega ao time comercial uma lista priorizada, com a nota e o motivo de cada ponto. O vendedor passa a ligar primeiro para quem está pronto para fechar.
 
-> Demonstração com uma empresa **fictícia** (Solar Prisma, energia solar para empresas). Todos os dados são inventados. Ainda não está publicado: para ver, rode localmente (veja "Como rodar").
+> Demonstração com uma empresa **fictícia** (Solar Prisma, energia solar para empresas). Todos os dados são inventados. **Demo ao vivo:** https://qualifica-leads-solar-prisma.onrender.com (o primeiro acesso pode levar até 1 minuto).
 
 ![Demonstração](docs/demo.gif)
 
@@ -82,7 +82,7 @@ O botão **"Ver uma conversa de exemplo"** reproduz um atendimento completo. Há
 
 Testes: `pip install -r requirements-dev.txt` e `python -m pytest -q` (90 testes: pontuação e casos de borda, ferramentas, API com LLM fake, exportação Excel, conversa completa, integrações, WhatsApp).
 
-Publicação gratuita: `render.yaml` (Render) e `Dockerfile` prontos, mais um workflow que mantém o serviço acordado. Ainda não foram usados.
+Publicação gratuita: `render.yaml` (Render) e `Dockerfile` prontos, mais um workflow que mantém o serviço acordado (o GitHub pausa crons após 60 dias sem commits).
 
 ## Tecnologias
 
